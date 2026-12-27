@@ -62,7 +62,7 @@ If lead time history is missing, falls back to `Item."Lead Time Calculation"` (s
 
 ### From a packaged .app
 
-Releases (when available) at [Releases page](https://github.com/GmsoftLtd/bc-safety-stock/releases).
+Releases (when available) at [Releases page](https://github.com/grigoriosmavrogeorgis/bc-safety-stock/releases).
 
 ## Usage
 
@@ -143,9 +143,9 @@ If you want to see real numbers without scrubbing live data:
 ### More free BC tools by GMSOFT
 
 - **bc-safety-stock** — Z-score safety stock calculator (you are here)
-- [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator) — Wilson EOQ calculator (how much to order)
-- [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point) — reorder point calculator (when to order)
-- [bc-ValueEntryGL-Audit](https://github.com/GmsoftLtd/bc-ValueEntryGL-Audit) — inventory-to-G/L audit
+- [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator) — Wilson EOQ calculator (how much to order)
+- [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point) — reorder point calculator (when to order)
+- [bc-ValueEntryGL-Audit](https://github.com/grigoriosmavrogeorgis/bc-ValueEntryGL-Audit) — inventory-to-G/L audit
 
 ## License
 
